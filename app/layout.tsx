@@ -3,9 +3,9 @@ import "./globals.css";
 import { AppShell } from "@/components/app-shell";
 
 export const metadata: Metadata = {
-  title: "Business Document Generation Automation",
+  title: "CreditFlow BA Toolkit",
   description:
-    "A senior banking BA portfolio case for evidence-grounded credit memo generation, rule governance, data lineage, value realization, and release assurance."
+    "Follow a mock commercial credit application from intake and approval controls through UAT, defect triage and release."
 };
 
 export default function RootLayout({

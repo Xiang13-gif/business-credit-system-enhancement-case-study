@@ -175,14 +175,14 @@ export default function HomePage() {
               Run Unified Workflow
               <ArrowRight className="h-4 w-4" />
             </Button>
-            <Button href="/rules" variant="secondary">
-              Explore Rule Governance
+            <Button href="/release" variant="secondary">
+              Inspect release gates
             </Button>
           </>
         }
-        description="A senior-level Banking Business Analyst / Product Owner portfolio case that connects evidence-grounded credit memo generation, business rule governance, critical data lineage, control assurance, measurable value, and release ownership."
-        eyebrow="Commercial Credit Transformation Portfolio"
-        title="Business Document Generation Automation"
+        description="Follow a mock commercial credit application from intake and approval controls through UAT, defect triage and release."
+        eyebrow="Commercial lending case study · Mock data"
+        title="CreditFlow BA Toolkit"
       />
 
       <div className="space-y-6 p-5 md:p-8">
@@ -202,20 +202,18 @@ export default function HomePage() {
                 <Building2 className="h-5 w-5" />
               </div>
               <div>
-                <h2 className="text-xl font-semibold">End-to-End Credit Transformation Case</h2>
+                <h2 className="text-xl font-semibold">Follow a case from intake to release</h2>
                 <p className="mt-3 max-w-4xl text-sm leading-6 text-muted-foreground">
-                  This project models how a commercial credit team can move from fragmented document follow-up to a
-                  governed decision platform: generate evidence-grounded submissions, control rules and data, manage
-                  policy exceptions, prove release readiness, and measure whether the product delivers value.
+                  Start with a credit case, change an input, and see which documents, approvals and blockers move with it. Then trace the requirements through testing and release readiness.
                 </p>
               </div>
             </div>
             <div className="mt-5 grid gap-3 md:grid-cols-4">
               {[
-                "Evidence-grounded document generation",
-                "Rule and data governance",
-                "Value and roadmap ownership",
-                "Release and operational assurance"
+                "Rule-driven case workflow",
+                "Approval and exception controls",
+                "UAT and defect evidence",
+                "Release decision gates"
               ].map((item) => (
                 <div className="rounded-lg border bg-muted/30 p-4 text-sm font-medium" key={item}>
                   {item}
